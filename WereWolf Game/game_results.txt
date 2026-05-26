@@ -1,0 +1,10 @@
+Winner: Werewolves
+
+Final Player Status:
+Arnab - Villager - Alive: False
+Rumaisha - Villager - Alive: False
+Fahim - Villager - Alive: True
+Pushpo - Villager - Alive: False
+IrajGay - Villager - Alive: True
+Shohan - Werewolf - Alive: True
+Tahmid - Werewolf - Alive: True
